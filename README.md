@@ -1,163 +1,318 @@
-<h1 align="left">Hi 👋, I'm Emmanuel Mose</h1>
+<h1 align="center">Hi 👋, I'm Emmanuel Mose</h1>
 
-<h3 align="left">
-Innovative and results-driven Software Developer with strong experience in full-stack web development, data analysis, and UI/UX design.<br/>
-Passionate about building scalable applications and intuitive user experiences.<br/>
-Skilled in React.js, Node.js, Django, Express.js, and cloud technologies.<br/>
-Adept in data visualization, software testing, and delivering efficient, user-centered digital solutions.
+<h3 align="center">
+💻 Full Stack Software Developer | 📊 Data Analyst | 🧪 QA/QE Engineer | 🌐 IT Support Specialist
 </h3>
 
----
+<p align="center">
+I build scalable web applications, analyze data to generate insights, and ensure software quality through testing and automation. Passionate about solving real-world problems using technology while continuously learning new tools and frameworks.
+</p>
 
-## 🌐 Connect With Me  
-<p align="left">
-  <a href="mailto:emmanuelmose10204@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/emmanuel-mose"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/EmmanuelMose"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://wa.me/254718146250"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
-  <a href="https://x.com/home"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="https://www.facebook.com/profile.php?id=100086807377245"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://www.instagram.com/combmose/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://www.tiktok.com/@user7984862204094"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@EmmanuelMose-cd9ee"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://t.me/+254718146250"><img src="https://img.shields.io/badge/Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3500&pause=1000&color=00C853&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Developer;QA%2FQE+Engineer;Data+Analyst;IT+Support+Specialist;Always+Learning+New+Technologies🚀" />
 </p>
 
 ---
 
-## 🚀 About Me  
-- 🔭 I’m currently working on **EventFastisha**  
-- 🌱 Learning **Angular** & **Next.js**  
-- 👨‍💻 Portfolio: **https://emmanuelmose.vercel.app**  
-- 💬 Ask me about **MERN Stack, Django, PostgreSQL, UI/UX**  
-- 📫 Reach me at **emmanuelmose10204@gmail.com**  
-- 📄 My Resume: **https://drive.google.com/drive/u/0/home**
+# 🌍 Connect With Me
 
----
+<p align="center">
 
-## 🛠️ Languages & Tools  
+<a href="mailto:emmanuelmose10204@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-### **Frontend**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="30"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="30"/>
+<a href="https://linkedin.com/in/emmanuel-mose">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/EmmanuelMose">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://wa.me/254718146250">
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/combmose/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+<a href="https://www.facebook.com/profile.php?id=100086807377245">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook"/>
+</a>
+
+<a href="https://www.youtube.com/@EmmanuelMose-cd9ee">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube"/>
+</a>
+
 </p>
 
 ---
 
-### **Backend**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="30" style="filter: invert(1);"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="30" style="filter: invert(1);"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="30"/>
+# 🚀 About Me
+
+```yaml
+Name: Emmanuel Mose
+
+Education:
+  - BSc Computer Science (Ongoing)
+  - Masinde Muliro University
+
+Current Roles:
+  - QA/QE Engineer @ Teach2Give (JITU)
+  - Software Development @ Power Learn Project Africa
+  - Data Science Learner @ ALX Africa
+
+Passionate About:
+  - Full Stack Development
+  - Data Analytics
+  - Software Testing
+  - UI/UX Design
+  - Cybersecurity
+  - Cloud Computing
+```
+
+### 🔭 Currently Working On
+
+- 🚀 EventFastisha
+- 📊 Data Analytics Projects
+- 🌐 Full Stack Applications
+- 🧪 Test Automation
+
+### 🌱 Currently Learning
+
+- Angular
+- Next.js
+- Machine Learning
+- DevOps
+- Docker
+
+### 👨‍💻 Portfolio
+
+https://emmanuelmose.vercel.app
+
+### 📫 Email
+
+emmanuelmose10204@gmail.com
+
+---
+
+# 💼 Professional Experience
+
+## 🧪 QA/QE Engineer — Teach2Give (JITU)
+
+- Manual Testing
+- API Testing
+- Cypress
+- Jest
+- K6 Performance Testing
+- Bug Reporting
+- Agile Development
+
+---
+
+## 💻 Software Development — Power Learn Project Africa
+
+- React
+- Node.js
+- Express
+- PostgreSQL
+- REST APIs
+- Git & GitHub
+
+---
+
+## 🖥 IT Support Specialist
+
+- Network Configuration
+- System Troubleshooting
+- User Support
+- Hardware Maintenance
+- Database Support
+
+---
+
+# 🏆 Certifications
+
+✅ IBM Cybersecurity Fundamentals
+
+✅ Cisco Networking
+
+✅ Cisco Data Science
+
+✅ ALX Data Analytics Fundamentals
+
+✅ Power Learn Project Software Development
+
+✅ Teach2Give QA/QE Program
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,typescript,javascript,html,css,tailwind,bootstrap,vite"/>
+</p>
+
+## Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,python,java"/>
+</p>
+
+## Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+</p>
+
+## Data Analytics
+
+<p>
+<img src="https://skillicons.dev/icons?i=python"/>
+</p>
+
+Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn • Google Sheets • Excel
+
+---
+
+## Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,vercel,netlify"/>
 </p>
 
 ---
 
-### **Databases**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="30"/>
+## Testing
+
+- Cypress
+- Jest
+- K6
+- Selenium
+- Postman
+
+---
+
+## UI/UX
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator"/>
 </p>
 
 ---
 
-### **Data Science & Visualization**
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="30"/>
-  <img src="https://www.vectorlogo.zone/logos/numpy/numpy-icon.svg" width="30"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="30"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="30" style="background:white; border-radius:5px;"/>
+# 🚀 Featured Projects
+
+## 🐄 MnyamaResQ
+
+A livestock emergency response platform connecting farmers with veterinary officers.
+
+**Stack**
+
+React • TypeScript • PostgreSQL
+
+---
+
+## 🏗 SiteWorks
+
+A Django-powered job marketplace connecting skilled workers with employers.
+
+---
+
+## 🏨 Luxury Stay
+
+A complete Hotel Management System built using:
+
+- React
+- TypeScript
+- Express
+- PostgreSQL
+
+---
+
+## 🎟 EventFastisha
+
+An event management platform designed for seamless event booking, ticketing, and administration.
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=EmmanuelMose&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmmanuelMose&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-### **UI/UX & Design**
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="30"/>
-  <img src="https://www.vectorlogo.zone/logos/adobe_xd/adobe_xd-icon.svg" width="30"/>
-  <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="30" style="filter:invert(1);"/>
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=EmmanuelMose&theme=tokyonight"/>
+
 </p>
 
 ---
 
+<p align="center">
 
-### **Cloud & DevOps**
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="30"/>
-  <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" width="30"/>
+<img src="https://github-profile-trophy.vercel.app/?username=EmmanuelMose&theme=algolia&column=7"/>
+
 </p>
 
 ---
 
-### **Software Testing**
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/cypress.svg" width="30" style="filter:invert(1);"/>
-  <img src="https://www.vectorlogo.zone/logos/k6_io/k6_io-icon.svg" width="30"/>
-  <img src="https://raw.githubusercontent.com/detain/svg-logos/master/svg/selenium-logo.svg" width="30"/>
+# 💡 Soft Skills
+
+✔ Leadership
+
+✔ Problem Solving
+
+✔ Communication
+
+✔ Critical Thinking
+
+✔ Team Collaboration
+
+✔ Adaptability
+
+✔ Time Management
+
+✔ Continuous Learning
+
+---
+
+# 🎯 Interests
+
+- 💻 Open Source
+- 🤖 Artificial Intelligence
+- 📊 Data Analytics
+- 🌍 Cloud Computing
+- 🎨 UI/UX Design
+- 🔐 Cybersecurity
+- 📚 Research
+- 🎬 Movies & Music
+
+---
+
+<p align="center">
+
+![](https://komarev.com/ghpvc/?username=EmmanuelMose&color=blue)
+
 </p>
 
 ---
 
-## 📚 Education  
-- 🎓 **BSc. Computer Science** — Masinde Muliro University (Ongoing)  
-- 🎓 **Full Stack Development** — Teach2Give, PLP  
-- 🎓 **Data Science** — ALX (Ongoing)
+<h3 align="center">
 
----
+⭐ Thanks for visiting my GitHub Profile! ⭐
 
-## 💼 Professional Experience  
+"Code. Learn. Build. Inspire."
 
-### **Teach2Give — Software Development Trainee (2025–Present)**
-- React.js, Tailwind CSS  
-- Node.js, Express.js  
-- SQL & PostgreSQL  
-- Testing: Jest, K6, Cypress  
-
-### **Masinde Muliro University — IT Trainee (2024)**
-- JavaFX & Android app development  
-- Networking, cabling & troubleshooting  
-- Database administration & user support  
-
----
-
-## 🧩 Projects  
-### 🔹 **MnyamaResQ**  
-React + TypeScript + PostgreSQL platform linking farmers with vet officers.  
-
-### 🔹 **SiteWorks**  
-Django job bidding platform connecting employers to workers.
-
-### 🔹 **Luxury Stay**  
-Hotel management system (React + TypeScript frontend & Express backend).
-
----
-
-## 🧠 Soft Skills  
-✔ Problem-solving  
-✔ Communication  
-✔ Teamwork  
-✔ Critical thinking  
-✔ Time management  
-✔ Leadership basics  
-
----
-
-## 🎧 Interests  
-- Research & tech reading  
-- Creative design  
-- Building new solutions  
-- Movies, music & socializing  
-
----
-
-### ⭐ *Thanks for visiting my profile!*  
+</h3>
