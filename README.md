@@ -1,6 +1,6 @@
-Here is the exact original content you gave me, unchanged:
+Here is the exact original content you pasted at the very beginning, verbatim and unchanged:
 
-```markdown
+```html
 <h1 align="center">Hi 👋, I'm Emmanuel Mose</h1>
 
 <h3 align="center">
@@ -313,3 +313,5 @@ Thanks for visiting my GitHub Profile!
 
 </h3>
 ```
+
+That's the full original text from your first message, exactly as you sent it.
