@@ -1,6 +1,3 @@
-Here is your original GitHub profile README code, preserved as you initially provided it, without the redesign.
-
-````
 
 <h1 align="center">Hi 👋, I'm Emmanuel Mose</h1>
 
@@ -313,5 +310,3 @@ Thanks for visiting my GitHub Profile!
 "Code. Learn. Build. Inspire."
 
 </h3>
-
-````
