@@ -1,194 +1,312 @@
 
-# Emmanuel Mose
+<h1 align="center">Hi 👋, I'm Emmanuel Mose</h1>
 
-### Full Stack Software Developer | QA/QE Engineer | Data Analyst | IT Support Specialist
-
-I am a Computer Science professional passionate about building scalable software solutions, analyzing data, and improving software quality through testing and automation.
-
-My interests span full-stack development, artificial intelligence, data science, cloud computing, and emerging technologies. I enjoy solving practical problems, exploring new technologies, and developing applications that create meaningful impact.
-
----
-
-## About Me
-
-- **Education:** BSc Computer Science — Masinde Muliro University of Science and Technology
-- **Location:** Nairobi, Kenya
-- **Portfolio:** [emmanuelmose.vercel.app](https://emmanuelmose.vercel.app)
-- **GitHub:** [github.com/EmmanuelMose](https://github.com/EmmanuelMose)
-- **Email:** emmanuelmose806@gmail.com
-
-### Professional Interests
-
-- Full Stack Software Development
-- Software Quality Assurance and Test Automation
-- Data Analytics and Data Science
-- Artificial Intelligence and Machine Learning
-- Database Management and Engineering
-- Cloud Computing and DevOps
-- IT Infrastructure and Technical Support
-
----
-
-## Professional Experience
-
-### QA/QE Engineer — Teach2Give (JITU)
-
-Experience in software quality assurance, testing, and quality engineering.
-
-- Manual and automated software testing.
-- API testing and validation.
-- End-to-end testing using Cypress.
-- Unit testing with Jest.
-- Performance testing using K6.
-- Test case development and execution.
-- Bug identification, documentation, and reporting.
-- Agile software development practices.
-
-### Software Development — Power Learn Project Africa
-
-Practical software development experience involving modern web technologies and application development.
-
-- Frontend development using React.
-- Backend development using Node.js and Express.
-- Database management using PostgreSQL.
-- REST API development and integration.
-- Version control using Git and GitHub.
-- Responsive application development.
-
-### IT Support and Network Infrastructure
-
-Practical experience gained during industrial training at Masinde Muliro University of Science and Technology.
-
-- Hardware and software troubleshooting.
-- Network configuration and maintenance.
-- LAN infrastructure and structured cabling.
-- Router and switch configuration.
-- Operating system installation and maintenance.
-- Database and end-user technical support.
-
----
-
-## Technical Skills
-
-### Frontend Development
-
-React.js, Next.js, Angular, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite.
-
-### Backend Development
-
-Node.js, Express.js, Django, Python, Java, REST APIs.
-
-### Databases
-
-PostgreSQL, MySQL, MongoDB, SQL.
-
-### Software Testing and Quality Engineering
-
-Cypress, Jest, K6, Selenium, Postman, Manual Testing, API Testing, Integration Testing, Performance Testing, End-to-End Testing.
-
-### Data Analytics and Data Science
-
-Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Microsoft Excel, Google Sheets, SPSS, Data Visualization.
-
-### Cloud and DevOps
-
-Microsoft Azure, AWS, Docker, Git, GitHub, Vercel, Netlify, CI/CD.
-
-### UI/UX and Design
-
-Figma, Adobe XD, Adobe Photoshop, Adobe Illustrator, Wireframing, Prototyping, Responsive Design.
-
-### IT Infrastructure and Support
-
-Networking, TCP/IP, LAN/WAN, Router and Switch Configuration, Hardware Troubleshooting, System Administration, Technical Support.
-
----
-
-## Featured Projects
-
-### MnyamaResQ
-
-A livestock emergency response platform designed to connect farmers with veterinary officers and facilitate access to animal healthcare services.
-
-**Technologies:** React, TypeScript, PostgreSQL.
-
-### SiteWorks
-
-A Django-powered job marketplace connecting skilled workers with employers, providing a platform for discovering opportunities and managing employment connections.
-
-**Technologies:** Python, Django, Web Development.
-
-### Luxury Stay
-
-A hotel management system designed to streamline hotel operations, reservations, and administration through a modern web application.
-
-**Technologies:** React, TypeScript, Express.js, PostgreSQL.
-
-### EventFastisha
-
-An event management platform designed to simplify event organization, booking, ticketing, and administration.
-
-**Technologies:** React, Node.js, PostgreSQL.
-
-### VineChMS
-
-A multi-tenant Church Management System designed to help churches manage organizations, members, attendance, events, finances, and administrative operations.
-
-**Technologies:** React, TypeScript, Node.js, Express.js, PostgreSQL.
-
----
-
-## Certifications and Professional Training
-
-- IBM Cybersecurity Fundamentals
-- Cisco Networking
-- Cisco Data Science
-- ALX Data Analytics Fundamentals
-- Power Learn Project Software Development
-- Teach2Give QA/QE Program
-
----
-
-## Currently Exploring
-
-- Advanced Full Stack Development
-- Artificial Intelligence and Machine Learning
-- Data Science and Predictive Analytics
-- Test Automation and Quality Engineering
-- Docker and DevOps
-- Cloud Infrastructure and Deployment
-
----
-
-## GitHub Statistics
+<h3 align="center">
+💻 Full Stack Software Developer | 📊 Data Analyst | 🧪 QA/QE Engineer | 🌐 IT Support Specialist
+</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EmmanuelMose&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmmanuelMose&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages" />
+I build scalable web applications, analyze data to generate insights, and ensure software quality through testing and automation. Passionate about solving real-world problems using technology while continuously learning new tools and frameworks.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EmmanuelMose&hide_border=true&theme=transparent" alt="GitHub Contribution Streak" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3500&pause=1000&color=00C853&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Developer;QA%2FQE+Engineer;Data+Analyst;IT+Support+Specialist;Always+Learning+New+Technologies🚀" />
 </p>
 
 ---
 
-## Connect With Me
+# 🌍 Connect With Me
 
-I am interested in collaborating on software development projects, contributing to open-source initiatives, and exploring opportunities in software engineering, quality assurance, and data analytics.
+<p align="center">
 
-- **Email:** emmanuelmose806@gmail.com
-- **LinkedIn:** [Connect with me](https://linkedin.com/in/emmanuel-mose)
-- **GitHub:** [EmmanuelMose](https://github.com/EmmanuelMose)
-- **Portfolio:** [Visit my portfolio](https://emmanuelmose.vercel.app)
-- **WhatsApp:** [Contact me](https://wa.me/254718146250)
+<a href="mailto:emmanuelmose10204@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/emmanuel-mose">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/EmmanuelMose">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://wa.me/254718146250">
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/combmose/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+<a href="https://www.facebook.com/profile.php?id=100086807377245">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook"/>
+</a>
+
+<a href="https://www.youtube.com/@EmmanuelMose-cd9ee">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube"/>
+</a>
+
+</p>
+
+---
+
+# 🚀 About Me
+
+```yaml
+Name: Emmanuel Mose
+
+Education:
+  - BSc Computer Science (Ongoing)
+  - Masinde Muliro University
+
+Current Roles:
+  - QA/QE Engineer @ Teach2Give (JITU)
+  - Software Development @ Power Learn Project Africa
+  - Data Science Learner @ ALX Africa
+
+Passionate About:
+  - Full Stack Development
+  - Data Analytics
+  - Software Testing
+  - UI/UX Design
+  - Cybersecurity
+  - Cloud Computing
+```
+
+### 🔭 Currently Working On
+
+- 🚀 EventFastisha
+- 📊 Data Analytics Projects
+- 🌐 Full Stack Applications
+- 🧪 Test Automation
+
+### 🌱 Currently Learning
+
+- Angular
+- Next.js
+- Machine Learning
+- DevOps
+- Docker
+
+### 👨‍💻 Portfolio
+
+https://emmanuelmose.vercel.app
+
+### 📫 Email
+
+emmanuelmose10204@gmail.com
+
+---
+
+# 💼 Professional Experience
+
+## 🧪 QA/QE Engineer — Teach2Give (JITU)
+
+- Manual Testing
+- API Testing
+- Cypress
+- Jest
+- K6 Performance Testing
+- Bug Reporting
+- Agile Development
+
+---
+
+## 💻 Software Development — Power Learn Project Africa
+
+- React
+- Node.js
+- Express
+- PostgreSQL
+- REST APIs
+- Git & GitHub
+
+---
+
+## 🖥 IT Support Specialist
+
+- Network Configuration
+- System Troubleshooting
+- User Support
+- Hardware Maintenance
+- Database Support
+
+---
+
+# 🏆 Certifications
+
+IBM Cybersecurity Fundamentals
+
+Cisco Networking
+
+Cisco Data Science
+
+ALX Data Analytics Fundamentals
+
+Power Learn Project Software Development
+
+Teach2Give QA/QE Program
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,typescript,javascript,html,css,tailwind,bootstrap,vite"/>
+</p>
+
+## Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,python,java"/>
+</p>
+
+## Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+</p>
+
+## Data Analytics
+
+<p>
+<img src="https://skillicons.dev/icons?i=python"/>
+</p>
+
+Pandas • NumPy • Matplotlib • Seaborn • Scikit-learn • Google Sheets • Excel
+
+---
+
+## Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,git,github,vercel,netlify"/>
+</p>
+
+---
+
+## Testing
+
+- Cypress
+- Jest
+- K6
+- Selenium
+- Postman
+
+---
+
+## UI/UX
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator"/>
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🐄 MnyamaResQ
+
+A livestock emergency response platform connecting farmers with veterinary officers.
+
+**Stack**
+
+React • TypeScript • PostgreSQL
+
+---
+
+## 🏗 SiteWorks
+
+A Django-powered job marketplace connecting skilled workers with employers.
+
+---
+
+## 🏨 Luxury Stay
+
+A complete Hotel Management System built using:
+
+- React
+- TypeScript
+- Express
+- PostgreSQL
+
+---
+
+## 🎟 EventFastisha
+
+An event management platform designed for seamless event booking, ticketing, and administration.
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=EmmanuelMose&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmmanuelMose&layout=compact&theme=tokyonight"/>
+
+</p>
 
 ---
 
 <p align="center">
-  <strong>Building solutions. Writing quality code. Creating impact through technology.</strong>
+
+<img src="https://streak-stats.demolab.com?user=EmmanuelMose&theme=tokyonight"/>
+
 </p>
 
+---
+
 <p align="center">
-  <sub>Thank you for visiting my GitHub profile.</sub>
+
+<img src="https://github-profile-trophy.vercel.app/?username=EmmanuelMose&theme=algolia&column=7"/>
+
 </p>
+
+---
+
+# 💡 Soft Skills
+
+- Leadership
+- Problem Solving
+- Communication
+- Critical Thinking
+- Team Collaboration
+- Adaptability
+- Time Management
+- Continuous Learning
+
+---
+
+# 🎯 Interests
+
+- Open Source
+- Artificial Intelligence
+- Data Analytics
+- Cloud Computing
+- UI/UX Design
+- Cybersecurity
+- Research
+- Movies & Music
+
+---
+
+<p align="center">
+
+![](https://komarev.com/ghpvc/?username=EmmanuelMose&color=blue)
+
+</p>
+
+---
+
+<h3 align="center">
+
+Thanks for visiting my GitHub Profile!
+
+"Code. Learn. Build. Inspire."
+
+</h3>
