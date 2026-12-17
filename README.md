@@ -1,6 +1,7 @@
-Here is the exact original content you pasted at the very beginning, verbatim and unchanged:
+Here is your original GitHub profile README code, preserved as you initially provided it, without the redesign.
 
-```html
+````
+
 <h1 align="center">Hi 👋, I'm Emmanuel Mose</h1>
 
 <h3 align="center">
@@ -312,6 +313,5 @@ Thanks for visiting my GitHub Profile!
 "Code. Learn. Build. Inspire."
 
 </h3>
-```
 
-That's the full original text from your first message, exactly as you sent it.
+````
